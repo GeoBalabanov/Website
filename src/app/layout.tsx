@@ -5,6 +5,7 @@ import { LOOK_SCRIPT } from "@/lib/look-script";
 import { Header } from "@/components/Header";
 import { SmoothScroll } from "@/components/SmoothScroll";
 import { ProjectTransitionProvider } from "@/components/transition/ProjectTransition";
+import { VisitAnalytics } from "@/components/VisitAnalytics";
 import { site } from "@/data/site";
 import "./globals.css";
 
@@ -44,6 +45,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
           <Header />
           {children}
         </ProjectTransitionProvider>
+        <VisitAnalytics />
       </body>
     </html>
   );
